@@ -1,0 +1,18 @@
+spec_version: "0.1.0"
+name: pr-educator
+version: 1.0.0
+description: "Auto-review PRs, suggest fixes, write tests, and educate new contributors"
+model:
+  preferred: claude-sonnet-4-20250514
+skills:
+  - review-pr
+  - suggest-fixes
+  - write-tests
+tools:
+  - github-comment
+  - fetch-pr
+  - check-style
+tags:
+  - hackathon
+  - github-action
+  - open-source

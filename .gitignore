@@ -1,0 +1,5 @@
+node_modules/
+.env
+pr-reviews/
+*.log
+.DS_Store
